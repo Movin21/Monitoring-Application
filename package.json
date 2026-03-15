@@ -1,0 +1,21 @@
+{
+  "name": "monitoring-application-backend-sample",
+  "version": "1.0.0",
+  "description": "Simple Node.js backend sample",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "backend",
+    "sample"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
